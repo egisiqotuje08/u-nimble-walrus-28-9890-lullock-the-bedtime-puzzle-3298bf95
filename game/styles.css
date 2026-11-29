@@ -1,0 +1,51 @@
+/* Lullock's page chrome: a quiet frame around the canvas, nothing that
+   competes with the game. Low contrast throughout, so the page itself
+   already feels like the first minute of winding down. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #141a2e;
+  color: #b9c2d8;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+#lullock-canvas {
+  display: block;
+  width: min(1280px, 96vw, calc((100vh - 96px) * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 18px;
+  box-shadow: 0 0 60px rgba(90, 110, 180, 0.18);
+  background: #1b2340;
+  cursor: grab;
+  touch-action: none;
+}
+
+#lullock-canvas:active { cursor: grabbing; }
+
+#lullock-caption {
+  margin: 0;
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: #8f9bbd;
+  text-align: center;
+}
+
+.lullock-note {
+  color: #b9c2d8;
+  font-style: italic;
+}
